@@ -1,0 +1,23 @@
+[
+  {"name":"AI Tag Remover","group":"Browser tools","text":"Clean AI labels and embedded metadata from photos, then export a fresh copy.","stack":"Images · Metadata","site":"https://apon-the-bot.github.io/ai-tag-remover/","repo":"ai-tag-remover","tool":true,"icon":"image"},
+  {"name":"Rice Leaf Disease Detection","group":"Browser tools","text":"Upload a rice leaf photo to compare eight image classes with a MobileNetV2 model.","stack":"TensorFlow · Flask","site":"https://leaf-disease-detection-sage.vercel.app/","repo":"rice-leaf-disease-detection","tool":true,"icon":"leaf"},
+  {"name":"ToolsBondhu","group":"Commerce","text":"A storefront for digital subscriptions, software and AI tools in Bangladesh.","stack":"Next.js · Prisma","site":"https://toolsbondhu.com.bd/","icon":"shop"},
+  {"name":"AI Haat","group":"Commerce","text":"Shop for AI subscriptions and software licenses with automated delivery.","stack":"Next.js · React","site":"https://aihaat.shop/","repo":"ai-haat","icon":"shop"},
+  {"name":"Lovable Pro Credits","group":"Commerce","text":"A checkout portal for developers buying Lovable credits in Bangladesh.","stack":"React · Tailwind","site":"https://lovableprocredits.com/","icon":"shop"},
+  {"name":"Blood Help BD","group":"Community & education","text":"Find blood donors by location and coordinate urgent requests across Bangladesh.","stack":"PHP · SQL","site":"https://bloodhelpbd.com/","icon":"heart"},
+  {"name":"Deshi Course","group":"Community & education","text":"A Bengali course platform with online enrollment and integrated payments.","stack":"React · Supabase","site":"https://www.deshicourse.com/","icon":"book"},
+  {"name":"Pocket Hotspot Manager","group":"Android","text":"Set per-device speed limits and data quotas on a rooted Android Wi-Fi hotspot.","stack":"Android · Magisk","repo":"pocket-hotspot-manager","release":true,"tool":true,"icon":"wifi"},
+  {"name":"PipraPay Gateway Mod","group":"Payments","text":"A self-hosted gateway that returns customers to the merchant after bKash, Nagad or Rocket payments.","stack":"PHP · MySQL","repo":"PipraPay-Mod","release":true,"tool":true,"icon":"wallet"},
+  {"name":"Payment SMS Companion App","group":"Android","text":"Sync mobile payment notifications from an Android phone to a PipraPay gateway.","stack":"Java · SQLite","repo":"piprapay-sms-companion-app","icon":"phone"},
+  {"name":"PolyMate","group":"Android","text":"A campus hub for polytechnic students in Bangladesh.","stack":"React Native · Expo","repo":"polymate","icon":"book"},
+  {"name":"BrickVision AI Quality Grading","group":"Machine learning","text":"Inspect clay bricks for defects and classify quality using color and texture features.","stack":"SVM · FastAPI","repo":"brickvision-quality-grading","icon":"box"},
+  {"name":"Soil Type & Quality Classifier","group":"Machine learning","text":"Compare three classifiers for soil type and nutrient quality using 96 visual features.","stack":"Python · Scikit-learn","repo":"soil-type-classification-ai","icon":"leaf"},
+  {"name":"Leaf Disease Identifier","group":"Machine learning","text":"Analyze a plant leaf image and display the predicted disease and suggested remedies.","stack":"Flask · TensorFlow","repo":"Leaf-Disease-Identifier-","icon":"leaf"},
+  {"name":"Veloce Speedometer Pro","group":"Browser tools","text":"A mobile-first speedometer with a live gauge and a customizable display.","stack":"React · TypeScript","repo":"Veloce-Speedometer-Pro","icon":"dial"},
+  {"name":"Speedometer","group":"Browser tools","text":"The original TypeScript speedometer component for real-time speed updates.","stack":"TypeScript · TSX","repo":"Speedometer","icon":"dial"},
+  {"name":"TPI Computer Club","group":"Community & education","text":"The public website for TPI Computer Club.","stack":"Club website","repo":"tpi-computer-club","icon":"book"},
+  {"name":"Apon Portfolio","group":"Community & education","text":"My personal site, project archive and collection of tools.","stack":"HTML · CSS · JavaScript","repo":"Apon-The-Bot.github.io","icon":"code"},
+  {"name":"ClipCove — Video Downloader & Converter","group":"Browser tools","text":"Download available video formats or convert media files with a progress display.","stack":"Node.js · FFmpeg","icon":"image","archive":true},
+  {"name":"Ashas Craft Studio","group":"Commerce","text":"An online craft store with inventory management and order automation.","stack":"TypeScript · Supabase","icon":"shop","archive":true},
+  {"name":"the n8n BD","group":"Community & education","text":"An automation community with courses, workflow resources and tools.","stack":"React · n8n","icon":"code","archive":true}
+]

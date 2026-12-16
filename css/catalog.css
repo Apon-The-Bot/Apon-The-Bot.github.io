@@ -1,0 +1,101 @@
+.entry-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.entry {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(20px, 2.2vw, 30px);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  transition: border-color .2s, box-shadow .2s;
+}
+.entry:hover, .entry:focus-within {border-color: var(--accent); box-shadow: var(--shadow-sm)}
+.entry-top, .entry-actions, .directory .bar, .directory nav, .filters {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.entry-top, .directory .bar {justify-content: space-between}
+.entry-top {margin-bottom: 18px}
+.entry svg {
+  width: 42px;
+  height: 42px;
+  padding: 9px;
+  border-radius: 13px;
+  fill: none;
+  stroke: currentColor;
+  color: var(--accent);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+  background: color-mix(in srgb, currentColor 9%, var(--surface));
+}
+.entry-top span, .directory output, .group-label {
+  font: 600 .74rem/1.5 ui-monospace, monospace;
+  text-transform: uppercase;
+  letter-spacing: .09em;
+  color: var(--muted);
+}
+.entry-top span::before {
+  display: inline-block;
+  content: "";
+  width: 7px;
+  height: 7px;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: var(--muted);
+}
+.live .entry-top span::before {background: #219361}
+.release .entry-top span::before {background: var(--accent-2)}
+.entry h3 {font-size: 1.25rem; line-height: 1.32; margin-bottom: 10px}
+.entry p, .entry small, .intro p, .entry-actions {color: var(--muted)}
+.entry p {font-size: .94rem; line-height: 1.6; margin-bottom: 20px}
+.entry small {margin-top: auto; font-weight: 500}
+.entry-actions {border-top: 1px solid var(--border); margin-top: 14px; padding-top: 12px; font-size: .9rem; flex-wrap: wrap}
+.entry-actions a {font-weight: 600; padding: 4px 0}
+.entry-actions a:first-child, .directory [aria-current], .intro span {color: var(--accent)}
+.dark .entry-actions a:first-child, .dark.directory [aria-current], .dark .entry svg, .dark .intro span {color: #ff9399}
+.entry-actions a:hover, .directory .bar a:hover {text-decoration: underline; text-underline-offset: 5px}
+.all-work {margin-top: 36px; text-align: center}
+.footer-links {flex-wrap: wrap}
+.directory, .directory * {cursor: auto}
+.directory a, .directory a *, .directory button {cursor: pointer}
+.directory [hidden] {display: none}
+.directory .bar {padding: 22px 0; border-bottom: 1px solid var(--border); font-weight: 600; font-size: .92rem}
+.directory footer.bar {margin-top: 72px; padding: 30px 0; border-top: 1px solid var(--border)}
+.directory nav {gap: clamp(12px, 3vw, 32px)}
+.directory button {font: inherit; border: 1px solid var(--border); background: var(--surface); color: var(--text); border-radius: 32px}
+.directory #mode {width: 38px; height: 38px; font-size: 1.35rem}
+.intro {padding: clamp(38px, 5vw, 68px) 0 26px}
+.intro h1 {font-size: clamp(2.6rem, 7vw, 5.75rem); letter-spacing: -.04em; font-weight: 800}
+.intro p {max-width: 620px; margin-top: 18px; font-size: clamp(1rem, 2vw, 1.15rem)}
+.filters {flex-wrap: wrap; gap: 8px; margin-bottom: 20px; font-size: .88rem}
+.filters button {padding: 8px 16px; font-weight: 500}
+.filters button:hover {border-color: var(--accent)}
+.filters button[aria-pressed="true"] {background: var(--text); color: var(--bg)}
+.phase {margin-top: 22px; padding-top: 24px; border-top: 1px solid var(--border)}
+.phase h2 {font-size: clamp(1.65rem, 3vw, 2.3rem); letter-spacing: -.045em}
+.group {margin: 25px 0 42px}
+.group-label {margin-bottom: 12px}
+@media(min-width: 901px) {
+  .directory .entry-grid:has(> :nth-child(2):last-child) {grid-template-columns: repeat(2, minmax(0,1fr))}
+}
+@media(min-width: 621px) {
+  .directory .entry:only-child {grid-column: 1/-1; display:grid; grid-template-columns: 1fr auto; column-gap: 24px}
+  .directory .entry:only-child .entry-top {grid-column: 1/-1}
+  .directory .entry:only-child p, .directory .entry:only-child small {grid-column: 1}
+  .directory .entry:only-child .entry-actions {grid-column: 2; grid-row: 2/5; margin: 0; padding: 0; border: 0}
+}
+@media(max-width: 900px) {
+  .entry-grid {grid-template-columns: repeat(2,minmax(0,1fr))}
+}
+@media(max-width: 620px) {
+  .entry-grid {grid-template-columns: 1fr; gap: 14px}
+  .footer-links {justify-content: center}
+  .directory .bar {font-size: .84rem; gap: 6px}
+  .directory .logo {font-size: 1rem}
+  .filters button {padding: 7px 12px}
+}

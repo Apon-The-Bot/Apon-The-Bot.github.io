@@ -19,3 +19,12 @@ Welcome to my personal portfolio website, live at [https://apon-the-bot.github.i
 - **Website:** [https://apon-the-bot.github.io](https://apon-the-bot.github.io)
 - **LinkedIn:** [MD Amanullah Sheikh Apon](https://www.linkedin.com/in/md-amanullah-sheikh-apon/)
 - **GitHub:** [@Apon-The-Bot](https://github.com/Apon-The-Bot)
+
+## Project directory
+
+The [project archive](https://apon-the-bot.github.io/projects/) and [tools](https://apon-the-bot.github.io/tools/) share one catalog with both homepages. To publish changes, edit `_catalog/projects.json`, run `python _catalog/build.py` with Python 3.10+ and commit the generated HTML alongside the catalog.
+
+- Add a verified public URL in `site` for browser projects. Use `repo` for the repository name under Apon-The-Bot.
+- Set `release` to true for an available GitHub release. Only live sites and releases appear on the homepages. Set `tool` to true to also list a usable tool.
+- Source-only entries appear after live projects. Set `archive` to true to suppress a discontinued site link and move the project to the last section.
+- Review links manually when a domain changes. The site does not test domains in visitors' browsers.
